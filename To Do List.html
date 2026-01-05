@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=0.1">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Mirza:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Main To Do App Wrapper -->
+<div class="todo-wrapper">
+    <!-- Header / Date Section -->
+    <div class="header">
+        <div class="date">
+        <div class="day"></div>
+        <div class="month-year">
+          <div class="month"></div>
+          <div class="year"></div>
+        </div>
+        <div class="weekday"></div>
+    </div>
+    <div class="task-part">
+        <!-- Task List (Rendered Dynamically by JavaScript) -->
+        <ul class="task-list"></ul>
+    </div>
+    <div class="buttons">
+        <!-- Add Task Button -->
+        <img src="SVG/plus-svgrepo-com.svg" alt="افزودن" class="add-btn">
+        <img src="SVG/error-svgrepo-com.svg" alt="پاک کردن" class="delete-btn">
+    </div>
+      <!-- Add Task Popup -->
+    <div id="add-popup" style="display: none;">
+    </div>
+    <!-- Delete All Tasks Confirmation Popup -->
+    <div id="delete-popup" style="display: none;">
+        <h3>حذف</h3>
+        <select id="task-select" multiple></select>
+        <button id="confirm-delete">حذف</button>
+    </div>
+</div>
+<!-- Main JavaScript File -->
+<script src="Script/script.js"></script>
+</body>
+</html>
